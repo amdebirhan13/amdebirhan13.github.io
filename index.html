@@ -12,9 +12,9 @@
 <style>
 :root{--navy:#06163f;--gold:#f2c34b;--muted:#dce6ff}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:28px 14px 38px;font-family:'Noto Sans Ethiopic','Nyala','Abyssinica SIL',sans-serif;color:#fff;background:radial-gradient(ellipse at 50% 5%,#19418f 0%,#0b2867 42%,#041333 100%);display:flex;justify-content:center;align-items:center}
-body:before{content:"";position:fixed;inset:0;background-image:url('pattern.png');background-repeat:repeat;background-size:420px 420px;opacity:.28;pointer-events:none}
-.page{width:min(100%,480px);position:relative;overflow:hidden;padding:30px 21px 26px;border:1.5px solid rgba(242,195,75,.9);border-radius:28px;background:linear-gradient(155deg,rgba(8,31,82,.88),rgba(3,15,47,.91));box-shadow:0 22px 65px #0008}
+body{margin:0;min-height:100vh;padding:18px 14px;font-family:'Noto Sans Ethiopic','Nyala','Abyssinica SIL',sans-serif;color:#fff;background:radial-gradient(ellipse at 50% 5%,#19418f 0%,#0b2867 42%,#041333 100%);display:flex;justify-content:center;align-items:flex-start}
+body:before{content:"";position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,480px);background-image:url('pattern_equal.png');background-repeat:repeat;background-size:240px 240px;opacity:.15;pointer-events:none}
+.page{width:min(100%,480px);min-height:calc(100vh - 36px);position:relative;overflow:hidden;padding:30px 21px 26px;border:1.5px solid rgba(242,195,75,.9);border-radius:28px;background:linear-gradient(155deg,rgba(8,31,82,.94),rgba(3,15,47,.96));box-shadow:0 22px 65px #0008}
 .page:before{content:"";position:absolute;inset:8px;border:1px solid rgba(242,195,75,.3);border-radius:21px;pointer-events:none}
 .content{position:relative;text-align:center}
 .logo-wrap{width:132px;height:132px;margin:0 auto 16px;padding:5px;border-radius:50%;background:linear-gradient(135deg,#fff4c3,var(--gold),#a87516);box-shadow:0 8px 26px #0008}
@@ -39,6 +39,7 @@ h1{font-size:clamp(22px,6vw,29px);line-height:1.55;margin:0 auto 7px;max-width:3
 .footer{margin:20px 0 0;color:#d4e0ff;font-size:12px;line-height:2}.footer strong{color:var(--gold)}
 @keyframes rise{to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.social{animation:none;opacity:1;transform:none}}
+@media(min-width:700px){body{padding:24px 0}.page{width:430px;min-height:calc(100vh - 48px);border-radius:30px}}
 @media(max-width:360px){.page{padding:25px 15px 21px}.social{font-size:13px;padding:9px 10px}}
 </style>
 </head>
